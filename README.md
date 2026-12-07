@@ -6,12 +6,18 @@ firmware onto supported boards directly from the browser, using the
 and [esptool-js](https://github.com/espressif/esptool-js). It is served
 at https://flasher.draftling.art/ from the project's own server
 (`/opt/flasher.draftling.art/www` there), deployed with `deploy.sh`.
-It was a GitHub Pages site (github.com/clackups/draftling-flasher)
-until then.
+
+This repository (github.com/clackups/draftling-flasher) holds the
+site; the firmware it serves is built in the main repository,
+github.com/clackups/draftling (see "Publishing a Release" in its
+`AGENTS.md`), where the site lived in `flasher/` for a while. It was
+once a GitHub Pages site from an earlier repository of this name,
+whose history is gone; this one has no GitHub Pages.
 
 The binaries (`firmware/`) are not in git (`.gitignore`): they are
-kept in this folder of the checkout the releases are made from, and
+kept in `firmware/` of the checkout the releases are made from, and
 `deploy.sh` copies them to the server with the rest of the site.
+See `AGENTS.md` for the rules.
 
 ## Layout
 
@@ -53,7 +59,7 @@ kept in this folder of the checkout the releases are made from, and
   picking a board populates a second dropdown with that board's
   `releases` (defaulting to the first / newest entry). The firmware's
   "Update firmware over WiFi" reads the first release of each board
-  (`docs/firmware-update.md`).
+  (`docs/firmware-update.md` in the main repository).
 
   A release may also have a `label` (shown in the version dropdown
   instead of its `tag`) and a `description` (shown under it). The
@@ -64,7 +70,7 @@ kept in this folder of the checkout the releases are made from, and
   A release's `parts` are its image for the default language pack. A
   release can also carry a `languagePacks` array with images built with
   other packs (`idf.py --preset <board> --lang-pack <pack> build`, see
-  "Language packs" in BUILDING.md):
+  "Language packs" in the main repository's BUILDING.md):
 
   ```json
   "languagePacks": [
@@ -87,10 +93,13 @@ kept in this folder of the checkout the releases are made from, and
 
 ## Updating firmware
 
-1. Build the firmware for each board (`firmware/build_release.sh`, see
-   "Publishing a Release" in AGENTS.md).
+1. Build the firmware for each board in the main repository
+   (`firmware/build_release.sh` there, see "Publishing a Release" in
+   its `AGENTS.md`).
 2. Create `firmware/<new-tag>/` and copy in, per board:
-   `draftling-<board>-bootloader.bin` (from `bootloader/bootloader.bin`),
+   `draftling-<board>-bootloader.bin` (from
+   `firmware/build/<board>/bootloader/bootloader.bin` of the main
+   repository, and so on),
    `draftling-<board>-partition-table.bin` (from
    `partition_table/partition-table.bin`), `draftling-<board>.bin`
    (from `draftling.bin`) and, for dual-OTA boards,
@@ -103,10 +112,10 @@ kept in this folder of the checkout the releases are made from, and
 4. When the Linux packages change, copy them to `firmware/<new-tag>/`
    and update the links, file names and versions in `linux.html`.
 5. Commit the site files (a normal commit; the history is never
-   rewritten) and deploy: `flasher/deploy.sh <ssh destination>`.
+   rewritten), push, and deploy: `./deploy.sh <ssh destination>`.
 
 Old versions are removed only on explicit request: then delete their
-entries and files and deploy with `flasher/deploy.sh --prune <ssh
+entries and files and deploy with `./deploy.sh --prune <ssh
 destination>`.
 
 ## Deployment

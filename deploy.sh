@@ -2,8 +2,8 @@
 # Deploy the web flasher (this folder, firmware/ included) to its
 # hosting, served as https://flasher.draftling.art/:
 #
-#   flasher/deploy.sh <ssh destination>           add and update files
-#   flasher/deploy.sh --prune <ssh destination>   also remove from the
+#   ./deploy.sh <ssh destination>                 add and update files
+#   ./deploy.sh --prune <ssh destination>         also remove from the
 #                                                 server what is not
 #                                                 here any more
 #
@@ -21,7 +21,7 @@
 #    mv www www.bad && mv www.prev www, on the server.
 #
 # <root> is /opt/flasher.draftling.art (FLASHER_ROOT to change it).
-# README.md, this script and dot files are not deployed. A failed run
+# README.md, AGENTS.md, this script and dot files are not deployed. A failed run
 # leaves the live site alone; the next run removes its leftovers.
 set -euo pipefail
 
@@ -71,7 +71,7 @@ ssh "$DEST" "set -e
 
 echo "== sending new and changed files${PRUNE:+ (removing files not here)}"
 rsync -rlt ${PRUNE:+--delete} --chmod=Du=rwx,Dg=rx,Do=,Fu=rw,Fg=r,Fo= \
-    --exclude='.*' --exclude=/README.md --exclude=/deploy.sh \
+    --exclude='.*' --exclude=/README.md --exclude=/AGENTS.md --exclude=/deploy.sh \
     ./ "$DEST:$ROOT/$NEW/"
 
 echo "== checking $(printf '%s\n' "$refs" | wc -l) referenced files"
