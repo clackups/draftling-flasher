@@ -266,7 +266,7 @@
       "chipFamily": "ESP32-S3",
       "releases": [
         {
-          "tag": "pr142-fd9d299",
+          "tag": "pr142-c5e951e",
           "flashMode": "dio",
           "flashFreq": "80m",
           "flashSize": "16MB",
@@ -274,15 +274,15 @@
           "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
           "parts": [
             {
-              "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-bootloader.bin",
+              "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-bootloader.bin",
               "offset": "0x0"
             },
             {
-              "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-partition-table.bin",
+              "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-partition-table.bin",
               "offset": "0x8000"
             },
             {
-              "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42.bin",
+              "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42.bin",
               "offset": "0x10000"
             }
           ],
@@ -293,15 +293,15 @@
               "description": "Ctrl+L cycles through US, Vietnamese, Korean and Japanese. Japanese: romaji become hiragana, Space converts to kanji. Korean: Dubeolsik layout, jamo composed into syllables. Vietnamese: Telex (aa, dd, w, s/f/r/x/j for tones). Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
               "parts": [
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-jkv-bootloader.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-jkv-bootloader.bin",
                   "offset": "0x0"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-jkv-partition-table.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-jkv-partition-table.bin",
                   "offset": "0x8000"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-jkv.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-jkv.bin",
                   "offset": "0x10000"
                 }
               ]
@@ -312,15 +312,15 @@
               "description": "Type pinyin; pick hanzi with Space or 1-9 from the status bar. Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
               "parts": [
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-chinese-bootloader.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-chinese-bootloader.bin",
                   "offset": "0x0"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-chinese-partition-table.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-chinese-partition-table.bin",
                   "offset": "0x8000"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-chinese.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-chinese.bin",
                   "offset": "0x10000"
                 }
               ]
@@ -331,15 +331,15 @@
               "description": "Hindi and Marathi InScript, Nepali Traditional / Romanized (Devanagari); Bengali InScript, Probhat and National (Jatiya); Telugu InScript, Sarala, RTS, Pothana and Apple; all shaped on the device. Tamil 99, Tamil Typewriter, Tamil InScript and Taravinyas. Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
               "parts": [
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-indic-bootloader.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-indic-bootloader.bin",
                   "offset": "0x0"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-indic-partition-table.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-indic-partition-table.bin",
                   "offset": "0x8000"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-waveshare_rlcd42-indic.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-waveshare_rlcd42-indic.bin",
                   "offset": "0x10000"
                 }
               ]
@@ -2543,7 +2543,7 @@
       "chipFamily": "ESP32-S3",
       "releases": [
         {
-          "tag": "pr142-fd9d299",
+          "tag": "pr142-c5e951e",
           "flashMode": "dio",
           "flashFreq": "80m",
           "flashSize": "16MB",
@@ -2551,15 +2551,15 @@
           "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
           "parts": [
             {
-              "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-bootloader.bin",
+              "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-bootloader.bin",
               "offset": "0x0"
             },
             {
-              "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-partition-table.bin",
+              "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-partition-table.bin",
               "offset": "0x8000"
             },
             {
-              "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8.bin",
+              "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8.bin",
               "offset": "0x10000"
             }
           ],
@@ -2570,15 +2570,15 @@
               "description": "Ctrl+L cycles through US, Vietnamese, Korean and Japanese. Japanese: romaji become hiragana, Space converts to kanji. Korean: Dubeolsik layout, jamo composed into syllables. Vietnamese: Telex (aa, dd, w, s/f/r/x/j for tones). Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
               "parts": [
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-jkv-bootloader.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-jkv-bootloader.bin",
                   "offset": "0x0"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-jkv-partition-table.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-jkv-partition-table.bin",
                   "offset": "0x8000"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-jkv.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-jkv.bin",
                   "offset": "0x10000"
                 }
               ]
@@ -2589,15 +2589,15 @@
               "description": "Type pinyin; pick hanzi with Space or 1-9 from the status bar. Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
               "parts": [
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-chinese-bootloader.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-chinese-bootloader.bin",
                   "offset": "0x0"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-chinese-partition-table.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-chinese-partition-table.bin",
                   "offset": "0x8000"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-chinese.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-chinese.bin",
                   "offset": "0x10000"
                 }
               ]
@@ -2608,15 +2608,15 @@
               "description": "Hindi and Marathi InScript, Nepali Traditional / Romanized (Devanagari); Bengali InScript, Probhat and National (Jatiya); Telugu InScript, Sarala, RTS, Pothana and Apple; all shaped on the device. Tamil 99, Tamil Typewriter, Tamil InScript and Taravinyas. Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
               "parts": [
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-indic-bootloader.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-indic-bootloader.bin",
                   "offset": "0x0"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-indic-partition-table.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-indic-partition-table.bin",
                   "offset": "0x8000"
                 },
                 {
-                  "path": "firmware/pr142-fd9d299/draftling-microjournal_rev8-indic.bin",
+                  "path": "firmware/pr142-c5e951e/draftling-microjournal_rev8-indic.bin",
                   "offset": "0x10000"
                 }
               ]
