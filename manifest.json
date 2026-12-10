@@ -1970,36 +1970,6 @@
       ]
     },
     {
-      "id": "waveshare_touch_lcd_7",
-      "name": "Waveshare ESP32-S3-Touch-LCD-7",
-      "description": "ESP32-S3, 7\" 800x480 RGB color LCD + GT911 touch (test build)",
-      "chipFamily": "ESP32-S3",
-      "releases": [
-        {
-          "tag": "main-95d5ce8",
-          "flashMode": "dio",
-          "flashFreq": "80m",
-          "flashSize": "16MB",
-          "defaultPackName": "Default (English, European layouts, Ukrainian, Hebrew)",
-          "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
-          "parts": [
-            {
-              "path": "firmware/main-95d5ce8/draftling-waveshare_touch_lcd_7-bootloader.bin",
-              "offset": "0x0"
-            },
-            {
-              "path": "firmware/main-95d5ce8/draftling-waveshare_touch_lcd_7-partition-table.bin",
-              "offset": "0x8000"
-            },
-            {
-              "path": "firmware/main-95d5ce8/draftling-waveshare_touch_lcd_7.bin",
-              "offset": "0x10000"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "microjournal_rev5",
       "name": "MicroJournal Rev 5.0 / 5.1",
       "description": "ESP32-S3, 320x240 color LCD (ILI9341 or ST7789, auto-detected), USB keyboard",
