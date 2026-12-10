@@ -1970,6 +1970,36 @@
       ]
     },
     {
+      "id": "waveshare_touch_lcd_7b",
+      "name": "Waveshare ESP32-S3-Touch-LCD-7B (test build)",
+      "description": "Test build. ESP32-S3, 7\" 1024x600 RGB color LCD + GT911 touch, dimmable backlight, battery level. Only for the 7B (1024x600), not the 800x480 ESP32-S3-Touch-LCD-7. No wake button: press RESET after sleep.",
+      "chipFamily": "ESP32-S3",
+      "releases": [
+        {
+          "tag": "pr141-4568350",
+          "flashMode": "dio",
+          "flashFreq": "80m",
+          "flashSize": "16MB",
+          "defaultPackName": "Default (English, European layouts, Ukrainian, Hebrew)",
+          "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
+          "parts": [
+            {
+              "path": "firmware/pr141-4568350/draftling-waveshare_touch_lcd_7b-bootloader.bin",
+              "offset": "0x0"
+            },
+            {
+              "path": "firmware/pr141-4568350/draftling-waveshare_touch_lcd_7b-partition-table.bin",
+              "offset": "0x8000"
+            },
+            {
+              "path": "firmware/pr141-4568350/draftling-waveshare_touch_lcd_7b.bin",
+              "offset": "0x10000"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "microjournal_rev5",
       "name": "MicroJournal Rev 5.0 / 5.1",
       "description": "ESP32-S3, 320x240 color LCD (ILI9341 or ST7789, auto-detected), USB keyboard",
