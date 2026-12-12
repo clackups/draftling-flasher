@@ -834,6 +834,95 @@
       ]
     },
     {
+      "id": "elecrow_crowpanel_579",
+      "name": "Elecrow CrowPanel ESP32-S3 5.79\" E-Paper HMI",
+      "description": "ESP32-S3, 5.79\" 792x272 e-paper (two SSD1683), Menu / Back buttons and a 3-way dial",
+      "chipFamily": "ESP32-S3",
+      "releases": [
+        {
+          "tag": "main-71719d9",
+          "flashMode": "dio",
+          "flashFreq": "80m",
+          "flashSize": "8MB",
+          "defaultPackName": "Default (English, European layouts, Ukrainian, Hebrew)",
+          "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
+          "parts": [
+            {
+              "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-bootloader.bin",
+              "offset": "0x0"
+            },
+            {
+              "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-partition-table.bin",
+              "offset": "0x8000"
+            },
+            {
+              "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579.bin",
+              "offset": "0x10000"
+            }
+          ],
+          "languagePacks": [
+            {
+              "id": "jkv",
+              "name": "Japanese, Korean, Vietnamese (English + Japanese romaji/kana/kanji, Korean 2-set Hangul, Vietnamese Telex)",
+              "description": "Ctrl+L cycles through US, Vietnamese, Korean and Japanese. Japanese: romaji become hiragana, Space converts to kanji. Korean: Dubeolsik layout, jamo composed into syllables. Vietnamese: Telex (aa, dd, w, s/f/r/x/j for tones). Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
+              "parts": [
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-jkv-bootloader.bin",
+                  "offset": "0x0"
+                },
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-jkv-partition-table.bin",
+                  "offset": "0x8000"
+                },
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-jkv.bin",
+                  "offset": "0x10000"
+                }
+              ]
+            },
+            {
+              "id": "chinese",
+              "name": "Chinese (English + Simplified Chinese pinyin)",
+              "description": "Type pinyin; pick hanzi with Space or 1-9 from the status bar. Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
+              "parts": [
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-chinese-bootloader.bin",
+                  "offset": "0x0"
+                },
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-chinese-partition-table.bin",
+                  "offset": "0x8000"
+                },
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-chinese.bin",
+                  "offset": "0x10000"
+                }
+              ]
+            },
+            {
+              "id": "indic",
+              "name": "Indic (English + Devanagari, Bengali, Telugu and Tamil)",
+              "description": "Hindi and Marathi InScript, Nepali Traditional / Romanized (Devanagari); Bengali InScript, Probhat and National (Jatiya); Telugu InScript, Sarala, RTS, Pothana and Apple; all shaped on the device. Tamil 99, Tamil Typewriter, Tamil InScript and Taravinyas. Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
+              "parts": [
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-indic-bootloader.bin",
+                  "offset": "0x0"
+                },
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-indic-partition-table.bin",
+                  "offset": "0x8000"
+                },
+                {
+                  "path": "firmware/main-71719d9/draftling-elecrow_crowpanel_579-indic.bin",
+                  "offset": "0x10000"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "seeed_reterminal_e1001",
       "name": "Seeed Studio reTerminal E1001",
       "description": "ESP32-S3, 7.5\" 800x480 e-paper (UC8179)",
