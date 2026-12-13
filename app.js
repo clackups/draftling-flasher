@@ -98,6 +98,9 @@ const espLoaderTerminal = {
 async function loadManifest() {
   const res = await fetch("manifest.json");
   manifest = await res.json();
+  // Board list in alphabetical order, whatever order manifest.json has.
+  manifest.boards.sort((a, b) =>
+    a.name.localeCompare(b.name, "en", { numeric: true, sensitivity: "base" }));
   renderBoards();
 }
 
