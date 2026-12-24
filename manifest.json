@@ -2072,28 +2072,6 @@
               "offset": "0x10000"
             }
           ]
-        },
-        {
-          "tag": "pr160-5bbfa4d",
-          "flashMode": "dio",
-          "flashFreq": "80m",
-          "flashSize": "4MB",
-          "defaultPackName": "Default (English, European layouts, Ukrainian, Hebrew)",
-          "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
-          "parts": [
-            {
-              "path": "firmware/pr160-5bbfa4d/draftling-zerowriter_ink-bootloader.bin",
-              "offset": "0x1000"
-            },
-            {
-              "path": "firmware/pr160-5bbfa4d/draftling-zerowriter_ink-partition-table.bin",
-              "offset": "0x8000"
-            },
-            {
-              "path": "firmware/pr160-5bbfa4d/draftling-zerowriter_ink.bin",
-              "offset": "0x10000"
-            }
-          ]
         }
       ]
     },
