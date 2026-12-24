@@ -2048,9 +2048,31 @@
     {
       "id": "zerowriter_ink",
       "name": "Zerowriter Ink+",
-      "description": "Test build of PR #160. ESP32 (Soldered Inkplate 5 Gen2), 5.2\" 1280x720 e-paper (ED052TC4), built-in Zerowriter keyboard (Meta + ` = Esc, Meta + 1..= = F1..F12, Meta + Backspace = Delete, Meta + arrows = Home / End / Page Up / Page Down), MicroSD, battery level. Unplug the keyboard cable inside the case before flashing: it shares the serial line with the USB port. Default language pack only (4 MB flash).",
+      "description": "Test build of PR #160. ESP32 (Soldered Inkplate 5 Gen2), 5.2\" 1280x720 e-paper (ED052TC4), built-in Zerowriter keyboard (Meta + ` = Esc, Meta + 1..= = F1..F12, Meta + Backspace = Delete, Meta + arrows = Home / End / Page Up / Page Down), MicroSD, battery level, your own key map from the Zerowriter firmware's keymap.json (F1 -> Settings -> Editor -> \"Use keymap.json\"). Unplug the keyboard cable inside the case before flashing: it shares the serial line with the USB port. Default language pack only (4 MB flash).",
       "chipFamily": "ESP32",
       "releases": [
+        {
+          "tag": "pr160-92acdec",
+          "flashMode": "dio",
+          "flashFreq": "80m",
+          "flashSize": "4MB",
+          "defaultPackName": "Default (English, European layouts, Ukrainian, Hebrew)",
+          "defaultPackDescription": "US English, Ukrainian, German, French, Hebrew, Swiss German, Swiss French, Italian, Portuguese (Portugal and Brazil), Spanish, UK, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, Belgian, French AZERTY AFNOR and Linux, BEPO, Dvorak, Crimean Tatar (two variants). Turn them on in F1 -> Settings -> Keyboard -> Active layouts.",
+          "parts": [
+            {
+              "path": "firmware/pr160-92acdec/draftling-zerowriter_ink-bootloader.bin",
+              "offset": "0x1000"
+            },
+            {
+              "path": "firmware/pr160-92acdec/draftling-zerowriter_ink-partition-table.bin",
+              "offset": "0x8000"
+            },
+            {
+              "path": "firmware/pr160-92acdec/draftling-zerowriter_ink.bin",
+              "offset": "0x10000"
+            }
+          ]
+        },
         {
           "tag": "pr160-5bbfa4d",
           "flashMode": "dio",
