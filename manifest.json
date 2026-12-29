@@ -218,8 +218,8 @@
       "chipFamily": "ESP32-S3",
       "releases": [
         {
-          "tag": "dbg166-76109e6",
-          "label": "Keyboard debug test dbg166-76109e6 (issue #166)",
+          "tag": "dbg166-1c43441",
+          "label": "Keyboard debug test dbg166-1c43441 (issue #166)",
           "description": "Test image for issue #166, not a release: it writes Bluetooth keyboard details and every key pressed to the USB serial log. Japanese, Korean, Vietnamese pack only. For normal use choose v1.0.36 instead.",
           "flashMode": "dio",
           "flashFreq": "80m",
@@ -228,15 +228,15 @@
           "defaultPackDescription": "Ctrl+L cycles through US, Vietnamese, Korean and Japanese. Japanese: romaji become hiragana, Space converts to kanji. Korean: Dubeolsik layout, jamo composed into syllables. Vietnamese: Telex (aa, dd, w, s/f/r/x/j for tones). Typing guide: https://github.com/clackups/draftling/blob/main/docs/language-packs.md",
           "parts": [
             {
-              "path": "firmware/dbg166-76109e6/draftling-waveshare_rlcd42-jkv-bootloader.bin",
+              "path": "firmware/dbg166-1c43441/draftling-waveshare_rlcd42-jkv-bootloader.bin",
               "offset": "0x0"
             },
             {
-              "path": "firmware/dbg166-76109e6/draftling-waveshare_rlcd42-jkv-partition-table.bin",
+              "path": "firmware/dbg166-1c43441/draftling-waveshare_rlcd42-jkv-partition-table.bin",
               "offset": "0x8000"
             },
             {
-              "path": "firmware/dbg166-76109e6/draftling-waveshare_rlcd42-jkv.bin",
+              "path": "firmware/dbg166-1c43441/draftling-waveshare_rlcd42-jkv.bin",
               "offset": "0x10000"
             }
           ]
